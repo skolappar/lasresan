@@ -1,14 +1,30 @@
 # Läsresan
 
-Gratis lästräning för åk 4–6: tolv korta texter i tre nivåer, med tre frågor till varje text.
-Ingen inloggning, inga konton, inga kakor och inga externa nätverksanrop. Framstegen sparas bara i
-webbläsarens `localStorage`.
-
-**Spela:** https://lasresan.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Tolv korta texter med läsförståelsefrågor i tre nivåer: på raderna, mellan raderna och ordkunskap. För åk 4–6.
 
 ![Läsresan](public/kort.png)
 
-Byggd med React + Vite + Tailwind, publicerad som statiska filer.
+**Spela:** https://lasresan.skolappar.org · **På Skolappar:** [skolappar.org/app/lasresan](https://www.skolappar.org/app/lasresan) · öppen källkod (MIT)
+
+## Om appen
+
+Läsresan är läsförståelse för åk 4–6: tolv egenförfattade texter om vardag, natur, historia, teknik och empati. Varje text är 90–115 ord och följs av tre frågor – en på raderna, en mellan raderna och en om ord och begrepp.
+
+Du kan få texten uppläst mening för mening, läsa i lugn takt och välja nivå. Svarar du fel visas det rätta svaret med en kort förklaring i stället för ett rött kryss, så att du lär dig av misstaget.
+
+Framstegen sparas lokalt: hur många texter du klarat och hur många frågor du svarat rätt på.
+
+Gratis, ingen inloggning, inga kakor, ingen spårning. Fungerar på iPad, dator och mobil.
+
+## Läroplanen
+
+Läsresan följer Lgr22 och tränar det här centrala innehållet:
+
+- **Svenska, åk 4–6 – Läsa och skriva:** Gemensam och enskild läsning. Strategier för att förstå och tolka ord, begrepp och texter från olika medier. Att urskilja texters budskap, både det direkt uttalade och sådant som är indirekt uttryckt. (SV.4-6.1.1)
+
+## Om Skolappar
+
+Läsresan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Läsresan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Så fungerar det
 
@@ -78,35 +94,12 @@ src/lib/progress.ts      framsteg i localStorage (lasresan-v1)
 scripts/verify-texts.mjs innehållskontroll
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-Koden: MIT – se [LICENSE](LICENSE). Texterna: CC BY 4.0.
-
-## Play it
-
-**https://lasresan.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/8f8d3bfd-65a0-41a4-8244-94808b1b0d93
-
-> Tolv korta texter med läsförståelsefrågor i tre nivåer: på raderna, mellan raderna och ordkunskap. För åk 4–6.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
